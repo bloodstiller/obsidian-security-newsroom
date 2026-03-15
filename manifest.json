@@ -1,0 +1,10 @@
+{
+  "id": "sec-newsroom",
+  "name": "Security Newsroom",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "A curated security intelligence newsroom with RSS feed aggregation and one-click web clipping for security professionals.",
+  "author": "bloodstiller",
+  "authorUrl": "https://github.com/bloodstiller",
+  "isDesktopOnly": true
+}

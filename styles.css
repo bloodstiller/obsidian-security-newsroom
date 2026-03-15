@@ -1,0 +1,232 @@
+/* ─────────────────────────────────────────────
+   Security Newsroom — styles.css
+   All classes are prefixed snr- to avoid clashes
+   ───────────────────────────────────────────── */
+
+/* Root container */
+.snr-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  font-size: 13px;
+  color: var(--text-normal);
+}
+
+/* ── Header ──────────────────────────────────── */
+.snr-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px 8px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  flex-shrink: 0;
+}
+
+.snr-header-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-normal);
+}
+
+.snr-shield {
+  font-size: 16px;
+}
+
+.snr-controls {
+  display: flex;
+  gap: 6px;
+}
+
+/* ── Buttons ─────────────────────────────────── */
+.snr-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.1s, border-color 0.1s;
+}
+
+.snr-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.snr-btn-primary {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.snr-btn-primary:hover {
+  background: var(--interactive-accent-hover);
+  border-color: var(--interactive-accent-hover);
+}
+
+.snr-btn-loading {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.snr-btn-sm {
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+/* ── Category Tabs ───────────────────────────── */
+.snr-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  flex-shrink: 0;
+}
+
+.snr-tab {
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--background-modifier-border);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.snr-tab:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.snr-tab.active {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  font-weight: 600;
+}
+
+/* ── Articles list ───────────────────────────── */
+.snr-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.snr-empty,
+.snr-loading-msg {
+  padding: 40px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* ── Article Card ────────────────────────────── */
+.snr-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  background: var(--background-primary);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.snr-card:hover {
+  border-color: var(--interactive-accent);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Meta row */
+.snr-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.snr-source {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.snr-date {
+  margin-left: auto;
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+/* Title */
+.snr-card-title {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-normal);
+  text-decoration: none;
+  margin-bottom: 4px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.snr-card-title:hover {
+  color: var(--interactive-accent);
+  text-decoration: none;
+}
+
+/* Snippet */
+.snr-card-snippet {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 4px 0 8px;
+}
+
+/* Actions */
+.snr-card-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+/* ── Badges ──────────────────────────────────── */
+.snr-badge {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+/* Colour variants */
+.snr-badge-red    { background: rgba(220, 38, 38,  0.15); color: #dc2626; }
+.snr-badge-purple { background: rgba(124, 58, 237, 0.15); color: #7c3aed; }
+.snr-badge-blue   { background: rgba(37, 99, 235,  0.15); color: #2563eb; }
+.snr-badge-green  { background: rgba(22, 163, 74,  0.15); color: #16a34a; }
+.snr-badge-orange { background: rgba(234, 88, 12,  0.15); color: #ea580c; }
+.snr-badge-yellow { background: rgba(202, 138, 4,   0.15); color: #ca8a04; }
+
+/* Dark-mode badge tweaks */
+.theme-dark .snr-badge-red    { color: #f87171; }
+.theme-dark .snr-badge-purple { color: #a78bfa; }
+.theme-dark .snr-badge-blue   { color: #60a5fa; }
+.theme-dark .snr-badge-green  { color: #4ade80; }
+.theme-dark .snr-badge-orange { color: #fb923c; }
+.theme-dark .snr-badge-yellow { color: #fbbf24; }
